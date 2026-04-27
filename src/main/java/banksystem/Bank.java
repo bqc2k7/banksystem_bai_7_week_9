@@ -15,7 +15,7 @@ import org.slf4j.LoggerFactory;
 public class Bank {
   private List<Customer> customerList;
   private static final Logger logger = LoggerFactory.getLogger(Bank.class);
-
+  int    testBot   =   100;  // Cố tình để thừa rất nhiều khoảng trắng
   /**
    * Khởi tạo ngân hàng.
    */
