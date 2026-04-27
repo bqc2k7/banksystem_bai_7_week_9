@@ -31,11 +31,9 @@ jobs:
           name: BankSystem-Artifact
           path: target/*.jar
 
-      # Đổi sang Bot ReviewDog xịn hơn
+      # Gọi Bot vào việc, không cần điều kiện if lằng nhằng
       - name: Checkstyle Inline Feedback
-        uses: reviewdog/action-checkstyle@v1
-        if: github.event_name == 'pull_request' && always()
+        uses: dbelyaev/action-checkstyle@master
+        if: always()
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
-          reporter: github-pr-review
-          checkstyle_config: google_checks.xml
