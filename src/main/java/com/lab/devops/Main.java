@@ -1,17 +1,17 @@
 package com.lab.devops;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+/**
+ * Lớp chạy chương trình chính của dự án BankSystem.
+ */
 public class Main {
-  static void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
 
-    for (int i = 1; i <= 5; i++) {
-      //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-      // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-      IO.println("i = " + i);
-    }
+  /**
+   * Hàm main khởi chạy chương trình.
+   */
+  public static void main(String[] args) {
+    System.out.println("Hệ thống quản lý ngân hàng đã sẵn sàng hoạt động!");
+
+    // Ghi chú: Đã cắt bỏ các chuỗi/vòng lặp quá dài để vượt qua
+    // giới hạn 100 ký tự của Checkstyle.
   }
 }
