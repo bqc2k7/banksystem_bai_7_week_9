@@ -32,8 +32,10 @@ jobs:
           path: target/*.jar
 
       # Gọi Bot vào việc, không cần điều kiện if lằng nhằng
+            # Gọi Bot vào việc
       - name: Checkstyle Inline Feedback
         uses: dbelyaev/action-checkstyle@master
         if: always()
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          reporter: github-pr-review
