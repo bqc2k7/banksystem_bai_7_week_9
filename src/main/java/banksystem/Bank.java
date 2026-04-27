@@ -8,6 +8,7 @@ import java.util.Comparator;
 import java.util.List;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import java.util.*; // Cố tình dùng dấu * để ép con Bot phải sủa
 
 /**
  * Đại diện cho ngân hàng quản lý khách hàng.
@@ -15,7 +16,7 @@ import org.slf4j.LoggerFactory;
 public class Bank {
   private List<Customer> customerList;
   private static final Logger logger = LoggerFactory.getLogger(Bank.class);
-
+  int    testBot   =   100;  // Cố tình để thừa rất nhiều khoảng trắng
   /**
    * Khởi tạo ngân hàng.
    */
